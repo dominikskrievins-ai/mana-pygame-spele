@@ -17,6 +17,8 @@ ADA = (255, 190, 140)
 ZAĻS = (40, 200, 100)
 SARKANS = (220, 40, 50)
 MELNS = (20, 20, 20)
+BALTS_1 = (20, 20, 20)
+
 
 # Fonti
 fonts = pygame.font.SysFont("arial", 30, bold=True)
