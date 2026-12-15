@@ -9,3 +9,8 @@ Savācot monētu, atskaņojas skaņas efekts.
 Spēles mērķis ir savākt 10 punktus.
 Pieskaroties zombijam, spēlētājs zaudē.
 Ekrānā ir redzami punkti un norādes par spēles vadību.
+
+Plānotie uzlabojumi
+Pievienot vairāk dažādu šķēršļu.
+Uzlabot spēles dizainu un grafiku.
+Pievienot vairākus spēles līmeņus.
