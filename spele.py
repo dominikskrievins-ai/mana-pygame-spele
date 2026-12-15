@@ -1,14 +1,19 @@
-
+# Pievieno pygame bibliotēku spēles veidošanai
 import pygame
+# Pievieno random bibliotēku nejaušu skaitļu izvēlei
 import random
-
+# Inicializē jeb ieslēdz pygame
 pygame.init()
 
 # Speles logs
+# Izveido spēles logu ar platumu 700 un augstumu 500 pikseļi
 screen = pygame.display.set_mode((700, 500))
+
+# Uzstāda spēles loga nosaukumu
 pygame.display.set_caption("Monetu vacejs")
 
 # Krasas
+# Krāsas tiek veidotas ar RGB vērtībām
 FONS = (20, 25, 50)
 BALTS = (255, 255, 255)
 DZELTENS = (255, 210, 30)
@@ -21,19 +26,24 @@ MELNS = (20, 20, 20)
 
 
 # Fonti
+# Izveido fontu punktu attēlošanai
 fonts = pygame.font.SysFont("arial", 30, bold=True)
+
+# Izveido lielāku fontu uzvaras un zaudējuma tekstam
 liels_fonts = pygame.font.SysFont("arial", 55, bold=True)
 
 # Attelu ielade
 bilde_speletajs = pygame.image.load("sprite.png").convert_alpha()
 bilde_zombijs = pygame.image.load("1.png").convert_alpha()
 
+#Maina attēlu izmērus
 bilde_speletajs = pygame.transform.scale(bilde_speletajs, (40, 40))
 bilde_zombijs = pygame.transform.scale(bilde_zombijs, (80, 80))
 
 
 
 # Speletajs un objekti
+# Izveido spēlētāja taisnstūri un nosaka tā sākuma atrašanās vietu un izmēru
 player = pygame.Rect(50, 50, 40, 60)
 coin = pygame.Rect(300, 200, 25, 25)
 danger = pygame.Rect(450, 250, 45, 60)
@@ -50,7 +60,8 @@ uzvareji = False
 zaudeji = False
 
 
-
+# GALVENAIS SPELES CIKLS
+# Spēle darbojas, kamēr running ir True
 running = True
 
 while running:
