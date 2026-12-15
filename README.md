@@ -29,3 +29,19 @@ spele.py – galvenais spēles pirmkods.
 sprite.png – spēlētāja attēls.
 1.png – zombija attēls.
 coin.wav – monētas savākšanas skaņas efekts.
+
+# Licenze
+Šim projektam izvēlējos MIT licenci, jo tā ir vienkārša un ļauj citiem brīvi izmantot, kopēt un pārveidot manu spēles kodu. Citi cilvēki drīkst izmantot manu kodu arī savos projektos, ja saglabā autortiesību un licences paziņojumu.
+
+# Kā palaist spēli?
+1. Nokopēt šīs GitHub repozitorijas HTTPS saiti.
+2. Atvērt Visual Studio Code (VS Code).
+3. Nospiest Ctrl + Shift + P.
+4. Ierakstīt Git Clone.
+5. Iekopēt HTTPS saiti un izvēlēties vietu, kur saglabāt repozitoriju.
+6. Atvērt projekta mapi VS Code.
+7. Pārliecināties, ka datorā ir instalēts Python.
+8. Atvērt termināli un instalēt Pygame bibliotēku: pip install pygame
+9. Palaist ar komandu: python spele.py
+10. Svarīgi: Lai spēle darbotos, visiem nepieciešamajiem failiem (sprite.png, 1.png un coin.wav) jāatrodas tajā pašā mapē, kur spele.py.
+
