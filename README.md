@@ -45,3 +45,5 @@ coin.wav – monētas savākšanas skaņas efekts.
 9. Palaist ar komandu: python spele.py
 10. Svarīgi: Lai spēle darbotos, visiem nepieciešamajiem failiem (sprite.png, 1.png un coin.wav) jāatrodas tajā pašā mapē, kur spele.py.
 
+# Lai izveidotu Readme izmantoju MI palīdzību
+
