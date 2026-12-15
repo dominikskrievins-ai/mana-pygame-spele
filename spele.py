@@ -17,12 +17,14 @@ ADA = (255, 190, 140)
 ZAĻS = (40, 200, 100)
 SARKANS = (220, 40, 50)
 MELNS = (20, 20, 20)
-BALTS_1 = (20, 20, 20)
+
 
 
 # Fonti
 fonts = pygame.font.SysFont("arial", 30, bold=True)
 liels_fonts = pygame.font.SysFont("arial", 55, bold=True)
+
+
 
 # Speletajs un objekti
 player = pygame.Rect(50, 50, 40, 60)
@@ -31,7 +33,7 @@ danger = pygame.Rect(450, 250, 45, 60)
 
 # Skana
 pygame.mixer.init()
-skana = pygame.mixer.Sound("coin.aiff")
+skana = pygame.mixer.Sound("coin.wav")
 
 # Mainigie
 punkti = 0
@@ -40,28 +42,7 @@ clock = pygame.time.Clock()
 uzvareji = False
 zaudeji = False
 
-# Cilvecina zimešana
-def zime_speletaju(x, y):
-    pygame.draw.circle(screen, ADA, (x + 20, y + 10), 12)
-    pygame.draw.rect(screen, ZILS, (x + 7, y + 23, 26, 25))
-    pygame.draw.line(screen, MELNS, (x + 13, y + 45), (x + 10, y + 60), 5)
-    pygame.draw.line(screen, MELNS, (x + 27, y + 45), (x + 30, y + 60), 5)
-    pygame.draw.line(screen, ADA, (x + 7, y + 28), (x, y + 40), 5)
-    pygame.draw.line(screen, ADA, (x + 33, y + 28), (x + 40, y + 40), 5)
-    pygame.draw.circle(screen, MELNS, (x + 16, y + 9), 2)
-    pygame.draw.circle(screen, MELNS, (x + 24, y + 9), 2)
 
-# Zombija zimesana
-def zime_zombiju(x, y):
-    pygame.draw.circle(screen, ZAĻS, (x + 22, y + 12), 13)
-    pygame.draw.rect(screen, ZAĻS, (x + 8, y + 25, 29, 25))
-    pygame.draw.line(screen, MELNS, (x + 15, y + 48), (x + 12, y + 60), 5)
-    pygame.draw.line(screen, MELNS, (x + 30, y + 48), (x + 34, y + 60), 5)
-    pygame.draw.line(screen, ZAĻS, (x + 8, y + 30), (x, y + 42), 5)
-    pygame.draw.line(screen, ZAĻS, (x + 37, y + 30), (x + 45, y + 42), 5)
-    pygame.draw.circle(screen, SARKANS, (x + 17, y + 10), 3)
-    pygame.draw.circle(screen, SARKANS, (x + 27, y + 10), 3)
-    pygame.draw.line(screen, MELNS, (x + 16, y + 19), (x + 28, y + 19), 2)
 
 running = True
 
@@ -108,8 +89,10 @@ while running:
     pygame.draw.circle(screen, BALTS, coin.center, 13, 2)
 
     # Cilvecini
-    zime_speletaju(player.x, player.y)
-    zime_zombiju(danger.x, danger.y)
+    bilde_speletajs = pygame.image.load("sprite.png")
+    bilde_zombijs = pygame.image.load("zombijs.png")
+    bilde_speletajs = pygame.transform.scale(bilde_speletajs, (40, 40))
+    bilde_zombijs = pygame.transform.scale(bilde_zombijs, (40, 40))
 
     # Punkti
     teksts = fonts.render("Punkti: " + str(punkti), True, BALTS)
