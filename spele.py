@@ -24,6 +24,13 @@ MELNS = (20, 20, 20)
 fonts = pygame.font.SysFont("arial", 30, bold=True)
 liels_fonts = pygame.font.SysFont("arial", 55, bold=True)
 
+# Attelu ielade
+bilde_speletajs = pygame.image.load("sprite.png").convert_alpha()
+bilde_zombijs = pygame.image.load("zombijs.png").convert_alpha()
+
+bilde_speletajs = pygame.transform.scale(bilde_speletajs, (40, 40))
+bilde_zombijs = pygame.transform.scale(bilde_zombijs, (45, 60))
+
 
 
 # Speletajs un objekti
@@ -87,12 +94,10 @@ while running:
     # Moneta
     pygame.draw.circle(screen, DZELTENS, coin.center, 13)
     pygame.draw.circle(screen, BALTS, coin.center, 13, 2)
-
-    # Cilvecini
-    bilde_speletajs = pygame.image.load("sprite.png")
-    bilde_zombijs = pygame.image.load("zombijs.png")
-    bilde_speletajs = pygame.transform.scale(bilde_speletajs, (40, 40))
-    bilde_zombijs = pygame.transform.scale(bilde_zombijs, (40, 40))
+    
+    # Speletaja un zombija atteli
+    screen.blit(bilde_speletajs, player)
+    screen.blit(bilde_zombijs, danger)
 
     # Punkti
     teksts = fonts.render("Punkti: " + str(punkti), True, BALTS)
